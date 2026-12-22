@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corecompass"
+version = "1.0.0"
+description = "Zero-float, pure-integer multi-hop evidence navigator for documents and codebases."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Taoli & Gemini" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
