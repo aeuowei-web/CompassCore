@@ -6,6 +6,10 @@
 
 **作者：** Taoli & Gemini · **协议：** [Apache-2.0](LICENSE) · **Python 导入名：** `corecompass`
 
+## 复现 AIR-Bench #661
+
+[三路检索器与复现命令](benchmarks/airbench/README.md) · 英文长文档 Recall@10 **55.12%**，官方 BM25 为 53.09%。参赛版使用原词、词干和词内四字符片段融合，关闭多跳导航。离线示例见 `python examples/long_doc.py`。
+
 ---
 
 ## 10 秒快速体验（零外部依赖）
@@ -42,18 +46,12 @@ Autonomous Bridge Chain: ['s1', 's2', 's3']
 
 ## 工作原理与局限（Limitations）
 
-- **纯整数位长差代数（`bit_algebra.py`）**：以位移不变的整数位长差 $\Delta_{\mathrm{bit}}^{(2)}(A, B)$ 替代浮点权重（`uint64` 安全至 $N = 10^{12}$，Lean 4 `T1–T2, T11`）；配合双势能单调停机 $\Phi(t) = |R_t| + (C(\mathrm{Opened}_t) - 1)$（`T4, T8`）实现无固定 `max_k` 自主停机。
+- **整数权重**。工程实现保留最高 15 位，计算四次幂位长并补偿移位。输入 46341 和 46340 时，截断结果为 0，精确定义为 1。参赛各组最大文档数为 5,049，文档频次权重未触发截断。
 - **词面/结构边界（`T12`）**：无法跨越零词面重叠的纯语义同义鸿沟（如“古埃及冥界之神” $\to$ “Osiris”）。
 - **多跳证据检索 $\ne$ 因果识别**：本库构建的是词面与图结构上的证据链，不执行统计学因果推断。
 - **验证范围**：以上为实验室内可复算结果，欢迎外部团队在新语料上与现代稠密检索器独立复现对比。
 
 ---
-
-## 关联仓库
-
-- **`CompassCore`**（本仓）：纯整数多跳证据检索器
-- **[`FilterCore`](https://github.com/aeuowei-web/FilterCore)**：零 GPU 纯整数语料质量过滤与残差去重器
-- **[`MemoryCore`](https://github.com/aeuowei-web/MemoryCore)**：2 表 7 列不可变 SQLite 底账（`CoreStore`）与长记忆 SDK
 
 ## 开源协议
 

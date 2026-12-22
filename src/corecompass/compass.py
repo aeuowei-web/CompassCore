@@ -1,14 +1,8 @@
-"""CoreCompass V8 — Pure-Discrete Zero-Magic Multi-Hop Navigator (Theorems T1-T12).
+"""Integer multi-hop navigation over explicit links, titles and lexical overlap.
 
-1:1 Isomorphic to Lean 4 Machine-Checked Theorems (`Apriori/proofs/lean4/CoreApriori.lean`):
-  - T1 & T2: Exact Pure-Integer Shannon Chain Rule (`B_joint + B_max <= 2U`, natural unit `U`)
-  - T3: Zero-Magic MDL Addressing Efficiency Preorder (`density_ge`)
-  - T4 & T8: Dual-Potential Lyapunov Closure (`Phi(t) = |R_t| + (C(Opened_t) - 1)`)
-  - T11: Strictly uint64-safe `delta_bit_p2` shift-invariant bit-algebra
-
-Supports BOTH explicit titles/links AND 100% title-free raw text via emergent pairwise
-Shannon locks, pure-integer TF-asymmetry, compound bigrams, bidirectional topological
-closure (`+U`), and anti-chain plateau beam selection.
+The implementation uses integer bit-length weights, including the 15-bit
+mantissa approximation documented in the README. Mathematical identities
+for individual operations do not establish correctness of the whole ranker.
 """
 
 from __future__ import annotations

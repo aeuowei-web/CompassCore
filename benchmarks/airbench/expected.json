@@ -1,0 +1,13 @@
+{
+  "long-doc/arxiv/en_gemini_test.json": "baf74f0a044e07cf4d8af626db5d2790ab854db2b8b00ff1f2c8550e5cf1c1c0",
+  "long-doc/arxiv/en_gpt3_test.json": "43ef4462dfb2e12a80c64ce50bf8454dfc65f9ab95591c800278dde1b51ff637",
+  "long-doc/arxiv/en_llm-survey_test.json": "ea6b31caf323af3772ff29583a9fdaed79b3dc98fbcc29e6a3b5eea1fb385e38",
+  "long-doc/book/en_origin-of-species_darwin_test.json": "a252049ec9108fdb7e4f723f466e3b9e844f548918b863937ccef9727bf57034",
+  "long-doc/healthcare/en_pubmed_100K-200K_1_test.json": "3f4510d9c5ae4ac07b1a1cb045e8d46e61873c96a8bad3f726f9dcadec5a0059",
+  "long-doc/healthcare/en_pubmed_100K-200K_2_test.json": "199f183c07e75094fcd9143e94980e317ba7b4a575ba7d9620a2b86aca7534aa",
+  "long-doc/healthcare/en_pubmed_30K-40K_10-merged_test.json": "35d92cc72e55b4fd32127bc48472489065e27ad5123913b4f9002221b10aaa5b",
+  "long-doc/healthcare/en_pubmed_40K-50K_5-merged_test.json": "ef7c40eb8c1ebe25791bdbae29798a2654268ce9d508a2e13372dde5876032b5",
+  "long-doc/law/en_lex_files_400K-500K_test.json": "d72a290ee69ae6c4a165025818a52fe725682373a8b1ca75e21d5758fc3ddc00",
+  "long-doc/law/en_lex_files_500K-600K_test.json": "33df452f3fdf7bf6f0eb356c3f046e9bd4cbcf1ca70cd69a8304ed165e285aff",
+  "long-doc/law/en_lex_files_600K-700K_test.json": "ecf3dc350bec4e626766b3c16a7317019e26deb058d2b3c91f17b02d7d72693b"
+}

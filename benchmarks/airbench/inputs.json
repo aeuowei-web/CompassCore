@@ -1,0 +1,200 @@
+[
+  {
+    "domain": "arxiv",
+    "source": "AIR-Bench/long-doc_arxiv_en",
+    "revision": "19c59f0e921c3cd9a4ff090ced71ef3d38b259c2",
+    "file": "AIR-Bench_24.05/gemini/corpus.jsonl",
+    "bytes": 173915,
+    "rows": 276,
+    "sha256": "93190e91f02ed59fbc8f051a7d8723e416b9619fb93b35728b5b21870d55b313"
+  },
+  {
+    "domain": "arxiv",
+    "source": "AIR-Bench/long-doc_arxiv_en",
+    "revision": "19c59f0e921c3cd9a4ff090ced71ef3d38b259c2",
+    "file": "AIR-Bench_24.05/gemini/test_queries.jsonl",
+    "bytes": 30511,
+    "rows": 249,
+    "sha256": "8e609fe242d9ae828313985042732596b4027514a8452c63ec02a78a3133f0c8"
+  },
+  {
+    "domain": "arxiv",
+    "source": "AIR-Bench/long-doc_arxiv_en",
+    "revision": "19c59f0e921c3cd9a4ff090ced71ef3d38b259c2",
+    "file": "AIR-Bench_24.05/gpt3/corpus.jsonl",
+    "bytes": 278187,
+    "rows": 515,
+    "sha256": "a6b0ae73338a368c21d6d8c7cc73e8f5a9ce56fe35a292e46623d3870c8ac3de"
+  },
+  {
+    "domain": "arxiv",
+    "source": "AIR-Bench/long-doc_arxiv_en",
+    "revision": "19c59f0e921c3cd9a4ff090ced71ef3d38b259c2",
+    "file": "AIR-Bench_24.05/gpt3/test_queries.jsonl",
+    "bytes": 36496,
+    "rows": 337,
+    "sha256": "cddc17cb688992c9a29eeb037a0f6eae03681f2f7569184f05d7aab1df168c13"
+  },
+  {
+    "domain": "arxiv",
+    "source": "AIR-Bench/long-doc_arxiv_en",
+    "revision": "19c59f0e921c3cd9a4ff090ced71ef3d38b259c2",
+    "file": "AIR-Bench_24.05/llm-survey/corpus.jsonl",
+    "bytes": 698979,
+    "rows": 1144,
+    "sha256": "ca6db9dfc5c57422b92c7c2cb89acb74c42f04a21d3c4aff863d09358923c324"
+  },
+  {
+    "domain": "arxiv",
+    "source": "AIR-Bench/long-doc_arxiv_en",
+    "revision": "19c59f0e921c3cd9a4ff090ced71ef3d38b259c2",
+    "file": "AIR-Bench_24.05/llm-survey/test_queries.jsonl",
+    "bytes": 43472,
+    "rows": 357,
+    "sha256": "5c5e6f4f06fb6eba8824eb6ceac76ab6460d1b31eb005552c379c0b35e92356f"
+  },
+  {
+    "domain": "book",
+    "source": "AIR-Bench/long-doc_book_en",
+    "revision": "d67e4c6c688f3540aaab1c62536f4462a2ed02e0",
+    "file": "AIR-Bench_24.05/origin-of-species_darwin/corpus.jsonl",
+    "bytes": 1101825,
+    "rows": 1758,
+    "sha256": "9d1bd2582205fc25db666ce692ced3ae0c4b3f7b194ea650cdf9e316c9cfe582"
+  },
+  {
+    "domain": "book",
+    "source": "AIR-Bench/long-doc_book_en",
+    "revision": "d67e4c6c688f3540aaab1c62536f4462a2ed02e0",
+    "file": "AIR-Bench_24.05/origin-of-species_darwin/test_queries.jsonl",
+    "bytes": 42622,
+    "rows": 366,
+    "sha256": "d3d020cad0e73a28f3133b01453c12d196113bc8e0c8f535888cb5fe0a63eb89"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_100K-200K_1/corpus.jsonl",
+    "bytes": 543578,
+    "rows": 899,
+    "sha256": "04cd11c9b9800bfe30b4c9a30175207b87541ee4d2d43772aea747bce8c08391"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_100K-200K_1/test_queries.jsonl",
+    "bytes": 45115,
+    "rows": 372,
+    "sha256": "2a464c037aea1edaa81f6be735ac515c34c9033a692e0f4b719874216b998bba"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_100K-200K_2/corpus.jsonl",
+    "bytes": 576783,
+    "rows": 872,
+    "sha256": "76dcca8bec429de12f10100a0d52b1dd666c55360647098460cde32887ef2305"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_100K-200K_2/test_queries.jsonl",
+    "bytes": 42209,
+    "rows": 355,
+    "sha256": "346088b467f54fee8b9b2d6a678be462a23fda4bb966b1967c87086423a0fc2b"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_30K-40K_10-merged/corpus.jsonl",
+    "bytes": 1445524,
+    "rows": 2154,
+    "sha256": "e00110c60d1adff9fde9223cc6e438a5730d70ed107927adbb943a3641413312"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_30K-40K_10-merged/test_queries.jsonl",
+    "bytes": 44707,
+    "rows": 368,
+    "sha256": "76ca253e70faf9508c90ff977f1884d05985c6b3df0d2698a2711c92bbd209ea"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_40K-50K_5-merged/corpus.jsonl",
+    "bytes": 876416,
+    "rows": 1731,
+    "sha256": "9ae942c14e492237712d8d986219995e11e2cb860823aa5836efc57587f9a3a0"
+  },
+  {
+    "domain": "healthcare",
+    "source": "AIR-Bench/long-doc_healthcare_en",
+    "revision": "6d93eeeb5741dbe0c02773619b56058407983d3c",
+    "file": "AIR-Bench_24.05/pubmed_40K-50K_5-merged/test_queries.jsonl",
+    "bytes": 41123,
+    "rows": 336,
+    "sha256": "0152ac64aec1398a95be45c45e87a4d1dc1e9a434aa1824234081e9c6ce555a5"
+  },
+  {
+    "domain": "law",
+    "source": "AIR-Bench/long-doc_law_en",
+    "revision": "1046caa9e0bd654a55859948df7733b9e64dbf38",
+    "file": "AIR-Bench_24.05/lex_files_400K-500K/corpus.jsonl",
+    "bytes": 2052909,
+    "rows": 3320,
+    "sha256": "2d6e10906681d69fd4ded159526a94c93e0819d474531e6e3028eb92d1cba60c"
+  },
+  {
+    "domain": "law",
+    "source": "AIR-Bench/long-doc_law_en",
+    "revision": "1046caa9e0bd654a55859948df7733b9e64dbf38",
+    "file": "AIR-Bench_24.05/lex_files_400K-500K/test_queries.jsonl",
+    "bytes": 38135,
+    "rows": 333,
+    "sha256": "78161dceda8d25baef2cc9d9103d8a538c9799feb75eaabc645e6b5a4ef5cb60"
+  },
+  {
+    "domain": "law",
+    "source": "AIR-Bench/long-doc_law_en",
+    "revision": "1046caa9e0bd654a55859948df7733b9e64dbf38",
+    "file": "AIR-Bench_24.05/lex_files_500K-600K/corpus.jsonl",
+    "bytes": 2696602,
+    "rows": 4087,
+    "sha256": "6d3e7c673f957e9902a3602e94a7e66492e1667ad5f3ea0d640a5fbceb8da1fb"
+  },
+  {
+    "domain": "law",
+    "source": "AIR-Bench/long-doc_law_en",
+    "revision": "1046caa9e0bd654a55859948df7733b9e64dbf38",
+    "file": "AIR-Bench_24.05/lex_files_500K-600K/test_queries.jsonl",
+    "bytes": 41684,
+    "rows": 346,
+    "sha256": "8722dbb7dde3dd9ed2a4c7469ecc0d0bfd31fa109bb0be43faa74e4020993105"
+  },
+  {
+    "domain": "law",
+    "source": "AIR-Bench/long-doc_law_en",
+    "revision": "1046caa9e0bd654a55859948df7733b9e64dbf38",
+    "file": "AIR-Bench_24.05/lex_files_600K-700K/corpus.jsonl",
+    "bytes": 3441514,
+    "rows": 5049,
+    "sha256": "b2d2f1f716fed3ad6ccb72dc07060504751afc8711423ed4a34db8a168865f34"
+  },
+  {
+    "domain": "law",
+    "source": "AIR-Bench/long-doc_law_en",
+    "revision": "1046caa9e0bd654a55859948df7733b9e64dbf38",
+    "file": "AIR-Bench_24.05/lex_files_600K-700K/test_queries.jsonl",
+    "bytes": 41713,
+    "rows": 338,
+    "sha256": "528b84e72157b305a8541f1b4297b7e33149fd28aa1cf01c02692c0817cf0606"
+  }
+]

@@ -6,6 +6,10 @@
 
 **Authors:** Taoli & Gemini · **License:** [Apache-2.0](LICENSE) · **Python import:** `corecompass`
 
+## Reproduce AIR-Bench #661
+
+[Three-channel ranker and replay instructions](benchmarks/airbench/README.md) · English Long Doc Recall@10 **55.12%** vs official BM25 53.09%. This entry combined atoms, stems and character four-grams with multi-hop navigation disabled. Try `python examples/long_doc.py` offline.
+
 ---
 
 ## 10-Second Quickstart (Zero Dependencies)
@@ -57,7 +61,7 @@ All experiments run on single-threaded CPU with pure Python `int` arithmetic (no
 
 ## How It Works
 
-1. **Integer Bit-Length Algebra (`bit_algebra.py`)**: Replaces floating-point IDF/BM25 weights with shift-invariant integer bit-length differences $\Delta_{\mathrm{bit}}^{(2)}(A, B) = \mathrm{bit\_length}(\max(1, A)^4) - \mathrm{bit\_length}(\max(1, B)^4)$, `uint64`-safe up to $N = 10^{12}$ (formalized in Lean 4 `T1–T2`, `T11`).
+1. **Integer weights**. The exact definition subtracts the bit lengths of fourth powers after clamping each input to at least one. The SDK retains the top 15 bits before raising to the fourth power and compensates for the shift. For 46341 and 46340 the SDK returns 0 while the exact difference is 1. AIR-Bench document counts and frequencies were at most 5,049, below the truncation threshold.
 2. **Directed Bridge Induction (`compass.py`)**: Uses titles or AST import edges when available; in title-free mode, induces directed bridges from pairwise co-occurrence locks and integer term-frequency asymmetry.
 3. **Monotone Halting (`max_k=None`)**: Expands candidate chains while minimizing a discrete dual-potential objective $\Phi(t) = |R_t| + (C(\mathrm{Opened}_t) - 1)$ (`T4`, `T8`), halting autonomously when no further residual coverage gain exists.
 
@@ -71,14 +75,6 @@ All experiments run on single-threaded CPU with pure Python `int` arithmetic (no
 - **Verification Scope**: Numbers above are from in-lab reproducible evaluations; external independent replication and head-to-head dense-retriever comparisons on new corpora are welcome.
 
 ---
-
-## Related Repositories
-
-| Repository | Role |
-|---|---|
-| **`CompassCore`** *(this repo)* | Standalone pure-integer multi-hop evidence retriever |
-| **[`FilterCore`](https://github.com/aeuowei-web/FilterCore)** | Standalone zero-GPU pure-integer corpus quality filter & residual deduplicator |
-| **[`MemoryCore`](https://github.com/aeuowei-web/MemoryCore)** | Immutable 2-table SQLite ledger (`CoreStore`) & pure-integer long-term memory SDK |
 
 ## License
 
