@@ -2,7 +2,7 @@
 
 **零浮点、零 GPU、纯 Python 标准库的整数位代数多跳证据检索器。**
 
-[English README](README.md) · [历史 60 题下游问答实验记录](logs/bench_corecompass_musique_60.md) · [Lean 4 形式化证明（`AprioriCore` · `T1–T40`）](https://github.com/aeuowei-web/AprioriCore/blob/main/proofs/README.md)
+[English README](README.md) · [历史 60 题下游问答实验记录](logs/bench_corecompass_musique_60.md)
 
 **作者：** Taoli & Gemini · **协议：** [Apache-2.0](LICENSE) · **Python 导入名：** `corecompass`
 
@@ -54,7 +54,6 @@ Autonomous Bridge Chain: ['s1', 's2', 's3']
 - **`CompassCore`**（本仓）：纯整数多跳证据检索器
 - **[`FilterCore`](https://github.com/aeuowei-web/FilterCore)**：零 GPU 纯整数语料质量过滤与残差去重器
 - **[`MemoryCore`](https://github.com/aeuowei-web/MemoryCore)**：2 表 7 列不可变 SQLite 底账（`CoreStore`）与长记忆 SDK
-- **[`AprioriCore`](https://github.com/aeuowei-web/AprioriCore)**：基础理论与 Lean 4 机器证明（`T1–T40`，85 条定理零 `sorry`）
 
 ## 开源协议
 

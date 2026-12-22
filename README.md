@@ -2,7 +2,7 @@
 
 **Zero-float, zero-GPU, pure-Python multi-hop evidence retrieval using integer bit-length algebra.**
 
-[中文版 README](README.zh-CN.md) · [Historical 60-Q Downstream QA Log](logs/bench_corecompass_musique_60.md) · [Formal Proofs (`AprioriCore`, Lean 4 `T1–T40`)](https://github.com/aeuowei-web/AprioriCore/blob/main/proofs/README.md)
+[中文版 README](README.zh-CN.md) · [Historical 60-Q Downstream QA Log](logs/bench_corecompass_musique_60.md)
 
 **Authors:** Taoli & Gemini · **License:** [Apache-2.0](LICENSE) · **Python import:** `corecompass`
 
@@ -65,7 +65,7 @@ All experiments run on single-threaded CPU with pure Python `int` arithmetic (no
 
 ## Limitations & Scientific Boundaries
 
-- **Purely Lexical / Structural**: Cannot bridge pure semantic synonyms with zero surface-form overlap (e.g., *"god of the underworld"* $\to$ *"Osiris"*); see Theorem `T12` in [`AprioriCore`](https://github.com/aeuowei-web/AprioriCore).
+- **Purely Lexical / Structural**: Cannot bridge pure semantic synonyms with zero surface-form overlap (e.g., *"god of the underworld"* $\to$ *"Osiris"*).
 - **Multi-Hop Retrieval ≠ Causal Inference**: Bridges connect evidence passages via lexical and graph structure; they do not perform statistical causal identification.
 - **Latency Overhead**: Computing multi-hop bridge closures takes ~`6.1×` the wall time of 2-hop PRF-BM25 on CPU.
 - **Verification Scope**: Numbers above are from in-lab reproducible evaluations; external independent replication and head-to-head dense-retriever comparisons on new corpora are welcome.
@@ -79,7 +79,6 @@ All experiments run on single-threaded CPU with pure Python `int` arithmetic (no
 | **`CompassCore`** *(this repo)* | Standalone pure-integer multi-hop evidence retriever |
 | **[`FilterCore`](https://github.com/aeuowei-web/FilterCore)** | Standalone zero-GPU pure-integer corpus quality filter & residual deduplicator |
 | **[`MemoryCore`](https://github.com/aeuowei-web/MemoryCore)** | Immutable 2-table SQLite ledger (`CoreStore`) & pure-integer long-term memory SDK |
-| **[`AprioriCore`](https://github.com/aeuowei-web/AprioriCore)** | Foundational theory & Lean 4 machine-checked proofs (`T1–T40`, 85 theorems, zero `sorry`) |
 
 ## License
 
